@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+<defs><linearGradient id="t" x1="0" x2="1"><stop stop-color="#e9e7ff"/><stop offset="1" stop-color="#b9c7ff"/></linearGradient></defs>
+<rect width="900" height="500" fill="url(#t)"/>
+<rect x="100" y="65" width="700" height="370" rx="24" fill="#fff" opacity=".96"/>
+<rect x="100" y="65" width="175" height="370" rx="24" fill="#292f48"/>
+<text x="135" y="115" fill="#fff" font-family="Arial" font-size="22" font-weight="700">My Tasks</text>
+<text x="135" y="165" fill="#bfc8e5" font-family="Arial" font-size="16">Home</text>
+<text x="135" y="205" fill="#fff" font-family="Arial" font-size="16">Today</text>
+<text x="135" y="245" fill="#bfc8e5" font-family="Arial" font-size="16">Completed</text>
+<text x="320" y="115" fill="#18213a" font-family="Arial" font-size="25" font-weight="700">Today's Tasks</text>
+<g font-family="Arial" font-size="16" fill="#18213a">
+<text x="350" y="175">Learn JavaScript</text><text x="350" y="235">Build a portfolio</text><text x="350" y="295">Go to the gym</text><text x="350" y="355">Read a book</text>
+</g>
+<g fill="#5546e8"><circle cx="325" cy="169" r="8"/><circle cx="325" cy="229" r="8"/><circle cx="325" cy="289" r="8"/><circle cx="325" cy="349" r="8"/></g>
+</svg>

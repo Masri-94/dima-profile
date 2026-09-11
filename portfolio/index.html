@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dima M. - Frontend Developer Portfolio">
+  <title>Dima ALMASRI. | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">Dima <span>ALMASRI.</span></a>
+
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode">☾</button>
+        <button id="menuToggle" class="menu-btn" type="button" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="profile">
+        <img src="assets/images/di.jpeg" alt="Profile illustration for Dima M." class="profile-photo">
+        <div class="profile-content">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Dima ALMASRI.</h1>
+          <h2>Frontend Developer</h2>
+          <p class="bio">
+            I'm a passionate web developer who enjoys building beautiful,
+            responsive and functional web applications. I love learning new
+            technologies and turning ideas into reality.
+          </p>
+
+          <div class="social-links" aria-label="Social links">
+            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-box">
+        <h2>My Skills & Interests</h2>
+        <div class="skills">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>React</span>
+          <span>TypeScript</span>
+          <span>Git & GitHub</span>
+          <span>UI/UX</span>
+          <span>Problem Solving</span>
+          <span>Teamwork</span>
+          <span>Web Design</span>
+          <span>APIs</span>
+          <span>Responsive Design</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">My work</p>
+            <h2>Featured Projects</h2>
+          </div>
+
+          <div class="filter-buttons" role="group" aria-label="Project filters">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="html-css" type="button">HTML/CSS</button>
+            <button class="filter-btn" data-filter="javascript" type="button">JavaScript</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="html-css" data-project="restaurant">
+            <img src="assets/images/restaurant.svg" alt="Restaurant website preview">
+            <div class="project-body">
+              <span class="category">Web Design</span>
+              <h3>Restaurant Website</h3>
+              <p>A modern responsive restaurant website with menu, gallery and reservation sections.</p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <button class="project-btn" type="button">View Details →</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="javascript" data-project="todo">
+            <img src="assets/images/todo.svg" alt="To-do application preview">
+            <div class="project-body">
+              <span class="category">Productivity</span>
+              <h3>To-Do App</h3>
+              <p>A simple task manager where users can add, delete and mark tasks as complete.</p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <button class="project-btn" type="button">View Details →</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="javascript" data-project="weather">
+            <img src="assets/images/weather.svg" alt="Weather application preview">
+            <div class="project-body">
+              <span class="category">Weather</span>
+              <h3>Weather App</h3>
+              <p>A weather application that displays current conditions and temperature using an API.</p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+              </div>
+              <button class="project-btn" type="button">View Details →</button>
+            </div>
+          </article>
+        </div>
+
+        <p id="noProjects" class="no-projects hidden">No projects found in this category.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h2>Let's work together.</h2>
+          <p class="contact-text">
+            Have a project or opportunity in mind? Send me a message and I'll get back to you.
+          </p>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label for="name">Name *</label>
+          <input id="name" name="name" type="text" placeholder="Your name">
+          <small class="error" id="nameError"></small>
+
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com">
+          <small class="error" id="emailError"></small>
+
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="5" placeholder="Your message..."></textarea>
+          <small class="error" id="messageError"></small>
+
+          <button class="submit-btn" type="submit">Send Message</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Dima <span>M.</span></strong> © 2026. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal hidden" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-info">
+        <span class="category" id="modalCategory"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <h3>Tech Stack</h3>
+        <div class="tags" id="modalTags"></div>
+        <h3>Features</h3>
+        <ul id="modalFeatures"></ul>
+        <a href="#" class="live-btn" id="modalLive" target="_blank" rel="noopener">View Live Project ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
